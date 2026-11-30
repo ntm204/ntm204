@@ -9,8 +9,8 @@ I also enjoy playing the piano, taking photos, and staying active.
 <!--START_SECTION:waka-->
 
 ```txt
-JavaScript   7 hrs 29 mins         ██████████░░░░░░░░░░░░░░░   40.31 %
-Markdown     1 hr 38 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   08.87 %
+JavaScript   5 hrs 47 mins         ████████▓░░░░░░░░░░░░░░░░   35.31 %
+Markdown     1 hr 48 mins          ██▓░░░░░░░░░░░░░░░░░░░░░░   11.05 %
 ```
 
 <!--END_SECTION:waka-->
